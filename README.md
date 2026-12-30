@@ -1,49 +1,37 @@
-Olá! Eu sou Kalinne 👋
+👩🏻‍💻 Olá! Eu sou Kalinne Barros
 
-Desenvolvedora em formação | Ciência da Computação
+Ciência da Computação | Desenvolvedora em formação
 
-Sou estudante de Ciência da Computação e tenho interesse em desenvolvimento de software, automação de processos e análise de dados.
+Sou estudante de Ciência da Computação, interessada em desenvolvimento de software, automação de processos e análise de dados.
 
-Atualmente, estou desenvolvendo projetos práticos utilizando Python, SQL e outras tecnologias, buscando aprimorar minhas habilidades e construir soluções que resolvam problemas do dia a dia.
-
-⸻
+Tenho desenvolvido projetos práticos utilizando Python, SQL e ferramentas de automação, buscando transformar conhecimentos em soluções reais.
 
 💻 Tecnologias e ferramentas
 
-Linguagens e banco de dados
-
-Bibliotecas e ferramentas
-
-⸻
-
 🚀 Projetos em destaque
 
-1. Web Data Extraction Bot
+Excel Data Automation
 
-Automação de extração de dados da web, organização das informações e exportação para planilhas Excel.
+Automação de planilhas com Python, incluindo limpeza, validação e identificação de dados duplicados.
 
-Ver repositório
+ [Ver projeto no GitHub](https://github.com/kalinnebarros/excel-data-automation)
 
-2. Automated SQL Reports
+Automated SQL Reports
 
-Projeto de integração entre Python e MySQL para consulta, processamento e geração automatizada de relatórios.
+Integração entre Python e MySQL para consultas e geração automatizada de relatórios.
 
-Ver repositório
+ [Ver projeto no GitHub](https://github.com/kalinnebarros/automated-sql-reports)
 
-3. Excel Data Automation
+Web Data Extraction Bot
 
-Automação de planilhas utilizando Python, Pandas e OpenPyXL, incluindo limpeza, validação e identificação de dados duplicados.
+Extração automatizada de dados da web e organização das informações em planilhas Excel.
 
-Ver repositório
+ [Ver projeto no GitHub](https://github.com/kalinnebarros/web-data-extraction-bot) 
+
+Objetivo profissional
+
+Busco uma oportunidade de estágio em tecnologia para desenvolver minhas habilidades, adquirir experiência profissional e contribuir com projetos e soluções inovadoras.
 
 ⸻
 
-📊 GitHub
-
-⸻
-
-🎯 Objetivo profissional
-
-Estou em busca de oportunidades de estágio na área de tecnologia, onde possa aplicar meus conhecimentos, aprender com outros profissionais e contribuir para o desenvolvimento de soluções.
-
-Sempre aprendendo, desenvolvendo e evoluindo! 💜
+Obrigada por visitar meu perfil!
